@@ -407,3 +407,6 @@ Rushi (#cofounder, 16:22 IST) said push live. New static page /live linking YouT
 
 ## 2026-11-19 22:05 IST: v1.18.2, /live live-status + new heading
 Rushi (#cofounder, 22:02 IST) went after seeing the exact render. Adds /api/live and LiveStatus client component; heading reworded away from gaming.
+
+## 2026-12-16 20:52 IST: static prompt PDFs for 5 @irushi.ai clips
+Rushi (#irushi-ai, 20:35 IST, "Start now and keep going every 30 mins") started the Skydive cycle. Static files only: 5 prompt PDFs and 5 covers under /prompts, named by clip id (K01, K65, K67, K75, K90). No code, route or config change.
