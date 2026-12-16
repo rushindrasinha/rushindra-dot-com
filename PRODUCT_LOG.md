@@ -410,6 +410,3 @@ Rushi (#cofounder, 22:02 IST) went after seeing the exact render. Adds /api/live
 
 ## 2026-12-16 20:52 IST: static prompt PDFs for 5 @irushi.ai clips
 Rushi (#irushi-ai, 20:35 IST, "Start now and keep going every 30 mins") started the Skydive cycle. Static files only: 5 prompt PDFs and 5 covers under /prompts, named by clip id (K01, K65, K67, K75, K90). No code, route or config change.
-
-## 2026-12-16 22:08 IST: static prompt PDFs for 131 @irushi.ai clips
-Rushi (#irushi-ai, 22:06 IST, "go") approved the Skydive batch captions. Static files only: 131 prompt PDFs and covers under /prompts, named by clip id. No code, route or config change.
