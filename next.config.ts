@@ -17,6 +17,9 @@ const nextConfig: NextConfig = {
       // claude-game-day so 50 MB of video stays out of this repo. Unlisted (that project sends noindex).
       { source: "/claude", destination: "https://claude-game-day.vercel.app/index.html" },
       { source: "/claude/:path*", destination: "https://claude-game-day.vercel.app/:path*" },
+      // /buildday: Build Day screen deck (20 Dec 2026). Static project claude-build-day; only the HTML goes through
+      // this rewrite, media loads straight from that project. Unlisted (noindex).
+      { source: "/buildday", destination: "https://claude-build-day-sepia.vercel.app/index.html" },
     ];
   },
   // Renamed bots keep their old /bots/<slug> URLs working (/go handles aliases itself).
