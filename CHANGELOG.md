@@ -4,6 +4,9 @@ All changes are logged here. Format: version → date → what changed → who a
 
 ---
 
+## v1.21.1 (2027-01-01)
+- /bots and /bots/[slug]: note that templates don't auto-update, plus an optional "Updated <date>" badge when a bot has updatedAt. No bot has updatedAt set yet. Open in Grok links and /go/<slug> redirects are unchanged.
+
 ## v1.21.0 (2027-01-01 20:45 IST)
 - Add /wrapped with the 2026 book, prompt, guide and follow ups for the personal Instagram Reel. Preserve /ares and all other routes.
 

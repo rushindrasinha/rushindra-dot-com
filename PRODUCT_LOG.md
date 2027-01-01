@@ -4,6 +4,10 @@ Timestamped record of every session, change, and decision. Never deleted — app
 
 ---
 
+## Session 018 — 2027-01-01
+
+Added the templates-don't-auto-update reinstall note on /bots and each /bots/[slug] page, plus an optional updatedAt field and "Updated <date>" badge. No bot has updatedAt set yet. Open in Grok links and /go redirects stay as they were. Preview PR only; not merged to main.
+
 ## Session 017 — 2027-01-01 20:45 IST
 
 Prepared the /wrapped reader page and five companion files for the 2026 Reel. The prompt can be copied locally or opened as text without submitting personal data. The /ares campaign stays separate. Public deployment requires owner approval.

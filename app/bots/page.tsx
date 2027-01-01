@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { BOTS, CATEGORIES, getBot } from "../lib/bots";
+import { formatBotDate, latestBotDate, REINSTALL_NOTE } from "../lib/updatedLabel";
 import BotGrid from "./BotGrid";
 import s from "./bots.module.css";
 
@@ -28,12 +29,7 @@ export default function BotsPage() {
     .sort((a, b) => b.count - a.count);
   const asks = BOTS.filter((b) => b.asksFirst).length;
   const scheduled = BOTS.filter((b) => b.runsOnItsOwn).length;
-  const updated = new Date(BOTS.map((b) => b.addedAt).sort().at(-1)!).toLocaleDateString("en-GB", {
-    day: "numeric",
-    month: "short",
-    year: "numeric",
-    timeZone: "Asia/Kolkata",
-  });
+  const updated = formatBotDate(latestBotDate(BOTS));
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -109,6 +105,8 @@ export default function BotsPage() {
             </div>
           </div>
         </header>
+
+        <p className={s.reinstall}>{REINSTALL_NOTE}</p>
 
         <h2 className={s.srOnly}>Start here</h2>
         <section className={s.startHere} aria-label="Start here">
