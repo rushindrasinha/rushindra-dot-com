@@ -4,6 +4,9 @@ All changes are logged here. Format: version → date → what changed → who a
 
 ---
 
+## v1.21.0 (2027-01-01 20:45 IST)
+- Add /wrapped with the 2026 book, prompt, guide and follow ups for the personal Instagram Reel. Preserve /ares and all other routes.
+
 ## v1.20.0 (2026-11-20 14:36 IST); approved by Rushi #web-dev 2026-11-20 14:27 IST, shipped to main.
 - /live design pass v3, "Broadcast": v2 read as black-and-white text with colour accents, so colour is now surface rather than accent. New hero centrepiece is a CSS/SVG broadcast monitor beside the LIVE / *Unscripted.* type: off air it shows a 7-bar SMPTE-style test pattern with an OFF AIR · BACK SOON plate and a CH 00 slug; on air it swaps to Rushi's portrait as a lime/near-black duotone with scanlines, viewfinder brackets, a red ● REC flag, a ticking HH:MM:SS:FF timecode, a NOW ON *platform* lower plate, and the whole screen becomes a link to that platform. Thick bezel with inner shadow and glass reflection, a tally light that is grey off air and red on air, and a 6 degree rotateY tilt on desktop only.
 - The five channels are now a bento channel guide of solid brand-colour blocks instead of a plain row list: YouTube on a darkened red (#e00030, kept AA with white text), Twitch #9146FF, Kick #53FC18 with near-black text, X near-black (ink in light mode) with a hairline border, Instagram on a real IG gradient. Each block carries its channel number, the platform name in the display face, note and handle, a round arrow, and a huge cropped platform glyph bleeding off the bottom-right corner. Hover lifts the block, rotates the glyph and fills the arrow. The live block gets a pulsing ● ON AIR badge, a red ring and jumps to first position.

@@ -4,6 +4,10 @@ Timestamped record of every session, change, and decision. Never deleted — app
 
 ---
 
+## Session 017 — 2027-01-01 20:45 IST
+
+Prepared the /wrapped reader page and five companion files for the 2026 Reel. The prompt can be copied locally or opened as text without submitting personal data. The /ares campaign stays separate. Public deployment requires owner approval.
+
 ## Session 016 — 2026-11-20 14:36 IST
 
 /live design pass v3 ("Broadcast"), branch `cursor/live-v3`, v1.20.0. Rushi's verdict on v2 was "it looks like black and white text with color accents, nothing about it looks designed", and he was right: v2 was typography on a flat field. v3 keeps v2's structure, data and copy and changes what the page is made of. Colour is now surface, not accent: a seven-bar SMPTE test pattern inside a CSS broadcast monitor in the hero, five solid brand-colour channel blocks in a bento grid, a rotated lime tape strip for the formats ticker, a 3px colour-bar strip as the page's top edge, and the colour bars clipped into the ghost RUSHINDRA.COM finale. The monitor is the new centrepiece and the only moment that changes character between off air and on air.

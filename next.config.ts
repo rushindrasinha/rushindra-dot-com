@@ -13,6 +13,7 @@ const nextConfig: NextConfig = {
       { source: "/v4", destination: "/v4/index.html" },
       // /ares: public lead-magnet page for the "comment ARES" Instagram campaign (indexed, unlike the previews)
       { source: "/ares", destination: "/ares/index.html" },
+      { source: "/wrapped", destination: "/wrapped/index.html" },
       // /claude: Claude Game Day keynote deck (20 Dec 2026). Static files live in the separate Vercel project
       // claude-game-day so 50 MB of video stays out of this repo. Unlisted (that project sends noindex).
       { source: "/claude", destination: "https://claude-game-day.vercel.app/index.html" },

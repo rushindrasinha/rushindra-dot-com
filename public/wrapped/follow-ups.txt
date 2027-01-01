@@ -1,0 +1,27 @@
+ARES  /  FIND ONE DAY YOU FORGOT
+Optional follow-ups. Use one at a time after the main prompt.
+
+WHEN THE ANSWER SOUNDS LIKE EVERYONE ELSE
+Delete the adjectives. Now show me three candidate openings, each built on a different pair of facts. For each, show me the two records behind it. Do not reuse the same event. Which one could only be mine? Write that page. If there is only one clue, ask for the exact missing detail instead.
+
+WHEN YOU HAVE TOO MUCH DATA
+Start with one monthly summary I choose. Pick an outlier and tell me the smallest second record that might explain it. Check the date and time zone. A clue is not a cause: show me the two records side by side and ask whether they connect before saying they do.
+
+WHEN YOU AREN'T A CREATOR
+Look for the invisible work: the thing I did again after stopping, what was easier the second time, a place I kept returning to, or the first time I taught someone what I had just learned. Choose only what my evidence supports. No public milestones required.
+
+WHEN YOU HAVE A YEAR OF PHOTOS
+I'll describe three photos in my own words: one from early in the year, one ordinary day and one from near the end. Find a detail that repeats or changes. If nothing repeats, ask what was happening just outside one frame. Do not identify anyone or guess where I was.
+
+WHEN YOU WANT A PDF
+Use the approved copy exactly. Make a 9:16 portrait book. Large headline, readable body, clean margins. Alternate full photos, bold numbers with units and quiet text pages. Use only the photos I approve; otherwise use type. If you cannot create files, give me one self-contained printable HTML document with inline CSS, no scripts, trackers or remote assets, and one section per page.
+
+BEFORE SHARING
+Make a separate public copy using only the pages I explicitly approve. Check visible text, image details, captions, metadata, links and small print. Omit my fact sheet, real-time locations, personal identifiers, other people's messages and unannounced projects. Show me the result for review. Do not send or publish it.
+
+WHEN THE BOOK READS LIKE A TIMELINE
+Take the most revealing pair of approved facts. Write three ways to open: a contradiction, a repeated detail and a question the second fact answers. Pick the strongest. Replace the date headings with short, concrete headlines. Give each page a job: reveal, rewind, change, return. Write the finished book now, not the options. Use my actual phrasing. No new facts.
+
+Example only, do not copy into my story:
+Before: "4 February: 2 km. 23 December: 10 km."
+After: "I ran five times as far to get to the same bakery. The blue shutter was down both times."
