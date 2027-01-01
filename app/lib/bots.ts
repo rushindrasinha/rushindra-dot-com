@@ -22,6 +22,7 @@ export type Bot = {
   asksFirst: boolean;
   featured: boolean;
   addedAt: string;
+  updatedAt?: string; // YYYY-MM-DD; set when a published template is revised
 };
 
 export const CATEGORIES: Record<string, { color: string; blurb: string }> = {
@@ -38,6 +39,13 @@ export const CATEGORIES: Record<string, { color: string; blurb: string }> = {
 };
 
 const SLUG = /^[a-z0-9]+(-[a-z0-9]+)*$/;
+const ISO_DATE = /^\d{4}-\d{2}-\d{2}$/;
+
+function isIsoDate(value: string): boolean {
+  if (!ISO_DATE.test(value)) return false;
+  const parsed = new Date(`${value}T00:00:00Z`);
+  return !Number.isNaN(parsed.getTime()) && parsed.toISOString().slice(0, 10) === value;
+}
 
 function validate(list: unknown[]): Bot[] {
   const seen = new Set<string>();
@@ -59,6 +67,10 @@ function validate(list: unknown[]): Bot[] {
     for (const a of b.aliases) {
       if (!SLUG.test(a) || seen.has(a)) fail(`alias "${a}" is malformed or already taken`);
       seen.add(a);
+    }
+    if (b.updatedAt !== undefined) {
+      if (typeof b.updatedAt !== "string" || !isIsoDate(b.updatedAt)) fail("updatedAt must be YYYY-MM-DD");
+      if (b.addedAt && b.updatedAt < b.addedAt) fail("updatedAt cannot be before addedAt");
     }
     return b;
   });

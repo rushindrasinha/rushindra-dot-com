@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { BOTS, CATEGORIES, getBot, related } from "../../lib/bots";
+import { REINSTALL_NOTE, updatedLabel } from "../../lib/updatedLabel";
 import { ArrowOut, BotCard, CopyLink } from "../BotGrid";
 import s from "../bots.module.css";
 
@@ -69,6 +70,7 @@ export default async function BotPage({ params }: { params: Promise<{ slug: stri
                 {bot.category} · {bot.platform}
               </Link>
               <h1 className={s.detailName}>{bot.name}</h1>
+              {bot.updatedAt && <span className={`${s.badge} ${s.detailUpdated}`}>{updatedLabel(bot.updatedAt)}</span>}
             </div>
           </div>
 
@@ -80,6 +82,7 @@ export default async function BotPage({ params }: { params: Promise<{ slug: stri
             </a>
             <CopyLink slug={bot.slug} className={s.share} />
           </div>
+          <p className={s.reinstall}>{REINSTALL_NOTE}</p>
 
           <div className={s.facts} style={hasDetail ? undefined : { gridTemplateColumns: "minmax(0, 1fr)", maxWidth: 520 }}>
             {hasDetail && (

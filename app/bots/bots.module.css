@@ -97,6 +97,15 @@
   font-weight: 500;
 }
 
+.reinstall {
+  margin: 0 0 40px;
+  max-width: 640px;
+  font-size: 14px;
+  line-height: 1.55;
+  color: var(--text-mid);
+  font-weight: 300;
+}
+
 .stats {
   display: grid;
   grid-template-columns: repeat(4, auto);
@@ -652,7 +661,15 @@
   display: flex;
   gap: 10px;
   flex-wrap: wrap;
-  margin-bottom: 48px;
+  margin-bottom: 14px;
+}
+
+.detail .reinstall {
+  margin: 0 0 40px;
+}
+
+.detailUpdated {
+  margin-top: 12px;
 }
 
 .actions .open {

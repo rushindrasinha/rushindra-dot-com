@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { track } from "@vercel/analytics";
 import type { Bot } from "../lib/bots";
+import { updatedLabel } from "../lib/updatedLabel";
 import s from "./bots.module.css";
 
 type Cat = { name: string; color: string; count: number };
@@ -74,7 +75,7 @@ export function BotCard({ bot, color, from }: { bot: Bot; color: string; from: s
         <Link href={`/bots/${bot.slug}`}>{bot.name}</Link>
       </h3>
       <p className={s.oneLiner}>{bot.oneLiner}</p>
-      {(bot.runsOnItsOwn || bot.asksFirst) && (
+      {(bot.runsOnItsOwn || bot.asksFirst || bot.updatedAt) && (
         <div className={s.badges}>
           {bot.runsOnItsOwn && (
             <span className={s.badge}>
@@ -86,6 +87,7 @@ export function BotCard({ bot, color, from }: { bot: Bot; color: string; from: s
               <Shield /> Asks before it acts
             </span>
           )}
+          {bot.updatedAt && <span className={s.badge}>{updatedLabel(bot.updatedAt)}</span>}
         </div>
       )}
       <div className={s.cardFoot}>
